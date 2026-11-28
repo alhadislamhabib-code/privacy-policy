@@ -19,4 +19,4 @@ Our app connects to the official Meta (Facebook) Graph API. By using our app to 
 We may update this Privacy Policy from time to time.
 
 ## 5. Contact Us
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at: **kinghabib406@gmail.com**
+If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at: **alhadislamhabib@gmail.com**
